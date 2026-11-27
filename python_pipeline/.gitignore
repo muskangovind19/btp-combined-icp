@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Generated files
+*.ply
+results/
+
+# Personal images
+WhatsApp*.jpeg
+Report.pdf
